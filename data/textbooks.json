@@ -1,0 +1,1789 @@
+{
+ "ui": {
+  "viewer": "Original textbook",
+  "edition": "Edition",
+  "previous": "Previous",
+  "next": "Next",
+  "show": "Show original",
+  "hide": "Hide original",
+  "showBrowse": "Show browse",
+  "hideBrowse": "Hide browse",
+  "loading": "Loading textbook…",
+  "failed": "Could not display this textbook page.",
+  "unmapped": "This edition has no matching section."
+ },
+ "editions": [
+  {
+   "label": "5th edition, 1998 (DjVu)",
+   "type": "djvu",
+   "file": "OSC_5th_Ed_1998.djvu"
+  },
+  {
+   "label": "7th edition, 2004 (scan)",
+   "type": "pdf",
+   "file": "OSC_7th_Ed_2004.pdf"
+  },
+  {
+   "label": "8th edition, 2008 (scan)",
+   "type": "pdf",
+   "file": "OSC_8th_Ed_2008.pdf"
+  },
+  {
+   "label": "9th edition, 2012",
+   "type": "pdf",
+   "file": "OSC_9th_Ed_2012.pdf"
+  },
+  {
+   "label": "10th edition, 2018",
+   "type": "pdf",
+   "file": "OSC_10th_Ed_2018.pdf"
+  }
+ ],
+ "sections": {
+  "01": {
+   "": [
+    23,
+    63,
+    21,
+    28,
+    31
+   ],
+   "1-1-what-operating-systems-do": [
+    23,
+    63,
+    21,
+    28,
+    32
+   ],
+   "1-2-computer-system-organization": [
+    41,
+    66,
+    24,
+    31,
+    35
+   ],
+   "1-3-computer-system-architecture": [
+    32,
+    72,
+    31,
+    36,
+    43
+   ],
+   "1-4-operating-system-operations": [
+    55,
+    77,
+    34,
+    45,
+    49
+   ],
+   "1-5-resource-management": [
+    null,
+    80,
+    37,
+    48,
+    55
+   ],
+   "1-6-security-and-protection": [
+    null,
+    86,
+    43,
+    54,
+    61
+   ],
+   "1-7-virtualization": [
+    91,
+    124,
+    90,
+    735,
+    62
+   ],
+   "1-8-distributed-systems": [
+    35,
+    88,
+    44,
+    59,
+    63
+   ],
+   "1-9-kernel-data-structures": [
+    null,
+    null,
+    null,
+    55,
+    64
+   ],
+   "1-10-computing-environments": [
+    null,
+    91,
+    48,
+    59,
+    68
+   ],
+   "1-11-free-and-open-source-operating-systems": [
+    null,
+    null,
+    51,
+    67,
+    74
+   ],
+   "1-12-summary": [
+    37,
+    94,
+    54,
+    71,
+    79
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "02": {
+   "": [
+    72,
+    99,
+    63,
+    79,
+    85
+   ],
+   "2-1-operating-system-services": [
+    72,
+    99,
+    63,
+    79,
+    85
+   ],
+   "2-2-user-and-operating-system-interface": [
+    null,
+    101,
+    66,
+    82,
+    88
+   ],
+   "2-3-system-calls": [
+    74,
+    103,
+    69,
+    86,
+    92
+   ],
+   "2-4-system-services": [
+    83,
+    115,
+    80,
+    98,
+    104
+   ],
+   "2-5-linkers-and-loaders": [
+    null,
+    null,
+    null,
+    null,
+    105
+   ],
+   "2-6-why-applications-are-operating-system-specific": [
+    null,
+    null,
+    null,
+    null,
+    107
+   ],
+   "2-7-operating-system-design-and-implementation": [
+    95,
+    116,
+    82,
+    99,
+    109
+   ],
+   "2-8-operating-system-structure": [
+    85,
+    118,
+    84,
+    102,
+    111
+   ],
+   "2-9-building-and-booting-an-operating-system": [
+    98,
+    130,
+    102,
+    115,
+    122
+   ],
+   "2-10-operating-system-debugging": [
+    null,
+    null,
+    98,
+    110,
+    125
+   ],
+   "2-11-summary": [
+    100,
+    132,
+    104,
+    117,
+    130
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "03": {
+   "": [
+    104,
+    141,
+    115,
+    129,
+    143
+   ],
+   "3-1-process-concept": [
+    104,
+    141,
+    115,
+    129,
+    144
+   ],
+   "3-2-process-scheduling": [
+    108,
+    145,
+    119,
+    134,
+    148
+   ],
+   "3-3-operations-on-processes": [
+    112,
+    150,
+    124,
+    139,
+    154
+   ],
+   "3-4-interprocess-communication": [
+    115,
+    156,
+    130,
+    146,
+    161
+   ],
+   "3-5-ipc-in-shared-memory-systems": [
+    115,
+    156,
+    130,
+    146,
+    163
+   ],
+   "3-6-ipc-in-message-passing-systems": [
+    123,
+    156,
+    130,
+    146,
+    165
+   ],
+   "3-7-examples-of-ipc-systems": [
+    123,
+    162,
+    137,
+    154,
+    170
+   ],
+   "3-8-communication-in-client-server-systems": [
+    null,
+    168,
+    142,
+    160,
+    183
+   ],
+   "3-9-summary": [
+    134,
+    175,
+    154,
+    171,
+    191
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "04": {
+   "": [
+    117,
+    187,
+    167,
+    187,
+    216
+   ],
+   "4-1-overview": [
+    117,
+    187,
+    167,
+    187,
+    217
+   ],
+   "4-2-multicore-programming": [
+    null,
+    null,
+    null,
+    190,
+    219
+   ],
+   "4-3-multithreading-models": [
+    117,
+    189,
+    171,
+    193,
+    223
+   ],
+   "4-4-thread-libraries": [
+    null,
+    191,
+    173,
+    195,
+    225
+   ],
+   "4-5-implicit-threading": [
+    null,
+    null,
+    null,
+    201,
+    233
+   ],
+   "4-6-threading-issues": [
+    null,
+    198,
+    179,
+    207,
+    245
+   ],
+   "4-7-operating-system-examples": [
+    null,
+    203,
+    185,
+    212,
+    251
+   ],
+   "4-8-summary": [
+    null,
+    206,
+    188,
+    215,
+    253
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "05": {
+   "": [
+    138,
+    213,
+    197,
+    285,
+    266
+   ],
+   "5-1-basic-concepts": [
+    138,
+    213,
+    197,
+    285,
+    267
+   ],
+   "5-2-scheduling-criteria": [
+    142,
+    217,
+    201,
+    289,
+    271
+   ],
+   "5-3-scheduling-algorithms": [
+    144,
+    218,
+    202,
+    290,
+    272
+   ],
+   "5-4-thread-scheduling": [
+    null,
+    232,
+    213,
+    301,
+    284
+   ],
+   "5-5-multi-processor-scheduling": [
+    156,
+    229,
+    214,
+    302,
+    287
+   ],
+   "5-6-real-time-cpu-scheduling": [
+    156,
+    764,
+    780,
+    307,
+    294
+   ],
+   "5-7-operating-system-examples": [
+    null,
+    233,
+    220,
+    314,
+    301
+   ],
+   "5-8-algorithm-evaluation": [
+    159,
+    241,
+    227,
+    324,
+    311
+   ],
+   "5-9-summary": [
+    164,
+    245,
+    231,
+    328,
+    317
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "06": {
+   "": [
+    169,
+    251,
+    239,
+    227,
+    332
+   ],
+   "6-1-background": [
+    169,
+    251,
+    239,
+    227,
+    332
+   ],
+   "6-2-the-critical-section-problem": [
+    171,
+    253,
+    241,
+    230,
+    335
+   ],
+   "6-3-peterson-s-solution": [
+    171,
+    255,
+    243,
+    231,
+    337
+   ],
+   "6-4-hardware-support-for-synchronization": [
+    178,
+    257,
+    245,
+    233,
+    340
+   ],
+   "6-5-mutex-locks": [
+    null,
+    null,
+    null,
+    236,
+    345
+   ],
+   "6-6-semaphores": [
+    181,
+    260,
+    248,
+    237,
+    347
+   ],
+   "6-7-monitors": [
+    195,
+    269,
+    258,
+    247,
+    351
+   ],
+   "6-8-liveness": [
+    181,
+    260,
+    248,
+    237,
+    358
+   ],
+   "6-9-evaluation": [
+    null,
+    null,
+    null,
+    null,
+    359
+   ],
+   "6-10-summary": [
+    213,
+    290,
+    281,
+    266,
+    361
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "07": {
+   "": [
+    186,
+    264,
+    253,
+    243,
+    375
+   ],
+   "7-1-classic-problems-of-synchronization": [
+    186,
+    264,
+    253,
+    243,
+    375
+   ],
+   "7-2-synchronization-within-the-kernel": [
+    null,
+    277,
+    266,
+    256,
+    381
+   ],
+   "7-3-posix-synchronization": [
+    null,
+    277,
+    266,
+    256,
+    385
+   ],
+   "7-4-synchronization-in-java": [
+    null,
+    269,
+    258,
+    247,
+    389
+   ],
+   "7-5-alternative-approaches": [
+    204,
+    282,
+    271,
+    262,
+    397
+   ],
+   "7-6-summary": [
+    null,
+    290,
+    281,
+    266,
+    400
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "08": {
+   "": [
+    220,
+    305,
+    297,
+    339,
+    415
+   ],
+   "8-1-system-model": [
+    220,
+    305,
+    297,
+    339,
+    416
+   ],
+   "8-2-deadlock-in-multithreaded-applications": [
+    null,
+    null,
+    null,
+    null,
+    417
+   ],
+   "8-3-deadlock-characterization": [
+    222,
+    307,
+    299,
+    341,
+    419
+   ],
+   "8-4-methods-for-handling-deadlocks": [
+    225,
+    312,
+    304,
+    346,
+    424
+   ],
+   "8-5-deadlock-prevention": [
+    227,
+    313,
+    305,
+    347,
+    425
+   ],
+   "8-6-deadlock-avoidance": [
+    230,
+    316,
+    308,
+    351,
+    428
+   ],
+   "8-7-deadlock-detection": [
+    236,
+    322,
+    315,
+    357,
+    435
+   ],
+   "8-8-recovery-from-deadlock": [
+    240,
+    326,
+    318,
+    361,
+    439
+   ],
+   "8-9-summary": [
+    null,
+    null,
+    320,
+    363,
+    441
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "09": {
+   "": [
+    250,
+    335,
+    329,
+    375,
+    455
+   ],
+   "9-1-background": [
+    250,
+    335,
+    329,
+    375,
+    455
+   ],
+   "9-2-contiguous-memory-allocation": [
+    260,
+    344,
+    338,
+    384,
+    462
+   ],
+   "9-3-paging": [
+    268,
+    348,
+    342,
+    390,
+    466
+   ],
+   "9-4-structure-of-the-page-table": [
+    268,
+    357,
+    351,
+    402,
+    477
+   ],
+   "9-5-swapping": [
+    257,
+    342,
+    336,
+    382,
+    482
+   ],
+   "9-6-example-intel-32-and-64-bit-architectures": [
+    null,
+    365,
+    359,
+    407,
+    485
+   ],
+   "9-7-example-armv8-architecture": [
+    null,
+    null,
+    null,
+    412,
+    489
+   ],
+   "9-8-summary": [
+    293,
+    null,
+    363,
+    413,
+    490
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "10": {
+   "": [
+    299,
+    375,
+    371,
+    421,
+    501
+   ],
+   "10-1-background": [
+    299,
+    375,
+    371,
+    421,
+    501
+   ],
+   "10-2-demand-paging": [
+    301,
+    379,
+    375,
+    425,
+    504
+   ],
+   "10-3-copy-on-write": [
+    null,
+    385,
+    381,
+    432,
+    511
+   ],
+   "10-4-page-replacement": [
+    310,
+    387,
+    383,
+    433,
+    513
+   ],
+   "10-5-allocation-of-frames": [
+    323,
+    400,
+    396,
+    445,
+    525
+   ],
+   "10-6-thrashing": [
+    327,
+    403,
+    400,
+    449,
+    531
+   ],
+   "10-7-memory-compression": [
+    null,
+    null,
+    null,
+    null,
+    537
+   ],
+   "10-8-allocating-kernel-memory": [
+    null,
+    413,
+    410,
+    460,
+    538
+   ],
+   "10-9-other-considerations": [
+    332,
+    417,
+    413,
+    463,
+    542
+   ],
+   "10-10-operating-system-examples": [
+    null,
+    423,
+    419,
+    469,
+    548
+   ],
+   "10-11-summary": [
+    339,
+    425,
+    421,
+    472,
+    552
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "11": {
+   "": [
+    440,
+    511,
+    519,
+    491,
+    573
+   ],
+   "11-1-overview-of-mass-storage-structure": [
+    440,
+    511,
+    519,
+    491,
+    573
+   ],
+   "11-2-hdd-scheduling": [
+    440,
+    516,
+    524,
+    496,
+    581
+   ],
+   "11-3-nvm-scheduling": [
+    null,
+    null,
+    null,
+    null,
+    585
+   ],
+   "11-4-error-detection-and-correction": [
+    452,
+    522,
+    530,
+    502,
+    586
+   ],
+   "11-5-storage-device-management": [
+    446,
+    522,
+    530,
+    502,
+    587
+   ],
+   "11-6-swap-space-management": [
+    450,
+    526,
+    534,
+    506,
+    591
+   ],
+   "11-7-storage-attachment": [
+    null,
+    515,
+    523,
+    495,
+    593
+   ],
+   "11-8-raid-structure": [
+    452,
+    528,
+    536,
+    508,
+    597
+   ],
+   "11-9-summary": [
+    455,
+    548,
+    557,
+    520,
+    609
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "12": {
+   "": [
+    406,
+    555,
+    569,
+    611,
+    617
+   ],
+   "12-1-overview": [
+    406,
+    555,
+    569,
+    611,
+    617
+   ],
+   "12-2-i-o-hardware": [
+    407,
+    556,
+    570,
+    612,
+    618
+   ],
+   "12-3-application-i-o-interface": [
+    417,
+    565,
+    579,
+    621,
+    628
+   ],
+   "12-4-kernel-i-o-subsystem": [
+    423,
+    571,
+    585,
+    628,
+    636
+   ],
+   "12-5-transforming-i-o-requests-to-hardware-operations": [
+    429,
+    579,
+    592,
+    635,
+    644
+   ],
+   "12-6-streams": [
+    null,
+    580,
+    594,
+    637,
+    647
+   ],
+   "12-7-performance": [
+    432,
+    582,
+    596,
+    639,
+    649
+   ],
+   "12-8-summary": [
+    436,
+    585,
+    599,
+    642,
+    652
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "13": {
+   "": [
+    347,
+    433,
+    435,
+    527,
+    659
+   ],
+   "13-1-file-concept": [
+    347,
+    433,
+    435,
+    527,
+    659
+   ],
+   "13-2-access-methods": [
+    356,
+    442,
+    444,
+    537,
+    669
+   ],
+   "13-3-directory-structure": [
+    359,
+    445,
+    447,
+    539,
+    671
+   ],
+   "13-4-protection": [
+    370,
+    462,
+    465,
+    557,
+    680
+   ],
+   "13-5-memory-mapped-files": [
+    null,
+    408,
+    404,
+    454,
+    685
+   ],
+   "13-6-summary": [
+    375,
+    467,
+    470,
+    562,
+    690
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "14": {
+   "": [
+    379,
+    471,
+    475,
+    567,
+    694
+   ],
+   "14-1-file-system-structure": [
+    379,
+    471,
+    475,
+    567,
+    695
+   ],
+   "14-2-file-system-operations": [
+    null,
+    473,
+    478,
+    570,
+    697
+   ],
+   "14-3-directory-implementation": [
+    395,
+    479,
+    484,
+    576,
+    699
+   ],
+   "14-4-allocation-methods": [
+    383,
+    481,
+    485,
+    577,
+    701
+   ],
+   "14-5-free-space-management": [
+    392,
+    489,
+    493,
+    585,
+    709
+   ],
+   "14-6-efficiency-and-performance": [
+    396,
+    491,
+    496,
+    588,
+    713
+   ],
+   "14-7-recovery": [
+    399,
+    495,
+    500,
+    592,
+    717
+   ],
+   "14-8-example-the-wafl-file-system": [
+    null,
+    504,
+    510,
+    601,
+    720
+   ],
+   "14-9-summary": [
+    401,
+    506,
+    512,
+    604,
+    724
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "15": {
+   "": [
+    null,
+    null,
+    null,
+    539,
+    730
+   ],
+   "15-1-file-systems": [
+    null,
+    null,
+    null,
+    539,
+    730
+   ],
+   "15-2-file-system-mounting": [
+    null,
+    455,
+    458,
+    550,
+    731
+   ],
+   "15-3-partitions-and-mounting": [
+    null,
+    455,
+    458,
+    550,
+    734
+   ],
+   "15-4-file-sharing": [
+    null,
+    457,
+    460,
+    552,
+    735
+   ],
+   "15-5-virtual-file-systems": [
+    null,
+    473,
+    478,
+    570,
+    736
+   ],
+   "15-6-remote-file-systems": [
+    523,
+    457,
+    460,
+    552,
+    738
+   ],
+   "15-7-consistency-semantics": [
+    null,
+    457,
+    460,
+    552,
+    741
+   ],
+   "15-8-nfs": [
+    536,
+    498,
+    504,
+    595,
+    743
+   ],
+   "15-9-summary": [
+    null,
+    null,
+    null,
+    null,
+    748
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "16": {
+   "": [
+    625,
+    619,
+    633,
+    681,
+    755
+   ],
+   "16-1-the-security-problem": [
+    625,
+    619,
+    633,
+    681,
+    755
+   ],
+   "16-2-program-threats": [
+    631,
+    623,
+    637,
+    685,
+    759
+   ],
+   "16-3-system-and-network-threats": [
+    632,
+    631,
+    645,
+    693,
+    768
+   ],
+   "16-4-cryptography-as-a-security-tool": [
+    639,
+    636,
+    650,
+    698,
+    771
+   ],
+   "16-5-user-authentication": [
+    627,
+    647,
+    661,
+    709,
+    782
+   ],
+   "16-6-implementing-security-defenses": [
+    636,
+    652,
+    666,
+    713,
+    787
+   ],
+   "16-7-an-example-windows-10": [
+    642,
+    662,
+    676,
+    723,
+    796
+   ],
+   "16-8-summary": [
+    null,
+    664,
+    677,
+    725,
+    798
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "17": {
+   "": [
+    599,
+    591,
+    605,
+    649,
+    803
+   ],
+   "17-1-goals-of-protection": [
+    599,
+    591,
+    605,
+    649,
+    803
+   ],
+   "17-2-principles-of-protection": [
+    null,
+    592,
+    606,
+    650,
+    804
+   ],
+   "17-3-protection-rings": [
+    null,
+    null,
+    null,
+    null,
+    805
+   ],
+   "17-4-domain-of-protection": [
+    600,
+    593,
+    607,
+    651,
+    807
+   ],
+   "17-5-access-matrix": [
+    606,
+    598,
+    612,
+    656,
+    811
+   ],
+   "17-6-implementation-of-the-access-matrix": [
+    610,
+    602,
+    616,
+    660,
+    815
+   ],
+   "17-7-revocation-of-access-rights": [
+    613,
+    606,
+    620,
+    664,
+    818
+   ],
+   "17-8-role-based-access-control": [
+    null,
+    605,
+    619,
+    663,
+    819
+   ],
+   "17-9-mandatory-access-control-mac": [
+    null,
+    null,
+    null,
+    null,
+    820
+   ],
+   "17-10-capability-based-systems": [
+    615,
+    607,
+    621,
+    665,
+    821
+   ],
+   "17-11-other-protection-improvement-methods": [
+    null,
+    null,
+    null,
+    null,
+    823
+   ],
+   "17-12-language-based-protection": [
+    618,
+    610,
+    624,
+    668,
+    826
+   ],
+   "17-13-summary": [
+    null,
+    615,
+    629,
+    673,
+    832
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "18": {
+   "": [
+    91,
+    124,
+    90,
+    735,
+    838
+   ],
+   "18-1-overview": [
+    91,
+    124,
+    90,
+    735,
+    838
+   ],
+   "18-2-history": [
+    null,
+    null,
+    null,
+    737,
+    840
+   ],
+   "18-3-benefits-and-features": [
+    null,
+    null,
+    null,
+    738,
+    841
+   ],
+   "18-4-building-blocks": [
+    null,
+    null,
+    null,
+    741,
+    844
+   ],
+   "18-5-types-of-vms-and-their-implementations": [
+    91,
+    124,
+    90,
+    745,
+    850
+   ],
+   "18-6-virtualization-and-operating-system-components": [
+    null,
+    null,
+    null,
+    752,
+    856
+   ],
+   "18-7-examples": [
+    null,
+    null,
+    null,
+    759,
+    863
+   ],
+   "18-8-virtualization-research": [
+    null,
+    null,
+    null,
+    null,
+    865
+   ],
+   "18-9-summary": [
+    null,
+    null,
+    null,
+    761,
+    866
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "19": {
+   "": [
+    481,
+    671,
+    685,
+    765,
+    871
+   ],
+   "19-1-advantages-of-distributed-systems": [
+    481,
+    671,
+    685,
+    765,
+    871
+   ],
+   "19-2-network-structure": [
+    487,
+    677,
+    691,
+    771,
+    873
+   ],
+   "19-3-communication-structure": [
+    490,
+    682,
+    696,
+    775,
+    876
+   ],
+   "19-4-network-and-distributed-operating-systems": [
+    508,
+    673,
+    687,
+    767,
+    887
+   ],
+   "19-5-design-issues-in-distributed-systems": [
+    517,
+    693,
+    709,
+    788,
+    891
+   ],
+   "19-6-distributed-file-systems": [
+    523,
+    701,
+    717,
+    789,
+    895
+   ],
+   "19-7-dfs-naming-and-transparency": [
+    525,
+    703,
+    719,
+    789,
+    899
+   ],
+   "19-8-remote-file-access": [
+    529,
+    706,
+    722,
+    789,
+    902
+   ],
+   "19-9-final-thoughts-on-distributed-file-systems": [
+    null,
+    null,
+    null,
+    null,
+    905
+   ],
+   "19-10-summary": [
+    null,
+    null,
+    null,
+    797,
+    906
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "20": {
+   "": [
+    697,
+    797,
+    813,
+    805,
+    915
+   ],
+   "20-1-linux-history": [
+    697,
+    797,
+    813,
+    805,
+    915
+   ],
+   "20-2-design-principles": [
+    702,
+    802,
+    818,
+    810,
+    920
+   ],
+   "20-3-kernel-modules": [
+    705,
+    805,
+    821,
+    813,
+    923
+   ],
+   "20-4-process-management": [
+    709,
+    808,
+    824,
+    816,
+    926
+   ],
+   "20-5-scheduling": [
+    713,
+    811,
+    827,
+    819,
+    930
+   ],
+   "20-6-memory-management": [
+    717,
+    816,
+    832,
+    824,
+    935
+   ],
+   "20-7-file-systems": [
+    725,
+    824,
+    840,
+    833,
+    943
+   ],
+   "20-8-input-and-output": [
+    730,
+    830,
+    846,
+    839,
+    950
+   ],
+   "20-9-interprocess-communication": [
+    734,
+    833,
+    849,
+    842,
+    952
+   ],
+   "20-10-network-structure": [
+    736,
+    834,
+    850,
+    843,
+    953
+   ],
+   "20-11-security": [
+    738,
+    837,
+    852,
+    845,
+    956
+   ],
+   "20-12-summary": [
+    741,
+    839,
+    855,
+    848,
+    958
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "21": {
+   "": [
+    745,
+    843,
+    859,
+    853,
+    963
+   ],
+   "21-1-history": [
+    745,
+    843,
+    859,
+    853,
+    963
+   ],
+   "21-2-design-principles": [
+    746,
+    845,
+    861,
+    855,
+    968
+   ],
+   "21-3-system-components": [
+    747,
+    847,
+    863,
+    862,
+    980
+   ],
+   "21-4-terminal-services-and-fast-user-switching": [
+    null,
+    null,
+    null,
+    886,
+    1016
+   ],
+   "21-5-file-system": [
+    766,
+    874,
+    890,
+    887,
+    1017
+   ],
+   "21-6-networking": [
+    773,
+    882,
+    898,
+    893,
+    1022
+   ],
+   "21-7-programmer-interface": [
+    779,
+    889,
+    904,
+    898,
+    1026
+   ],
+   "21-8-summary": [
+    null,
+    896,
+    912,
+    907,
+    1037
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "appendix": {
+   "": [
+    788,
+    899,
+    915,
+    911,
+    1043
+   ],
+   "a-1-feature-migration": [
+    788,
+    899,
+    915,
+    911,
+    1043
+   ],
+   "early-systems": [
+    790,
+    899,
+    916,
+    912,
+    1044
+   ],
+   "influential-systems": [
+    794,
+    905,
+    923,
+    919,
+    1051
+   ],
+   "the-bsd-system": [
+    649,
+    null,
+    null,
+    null,
+    1125
+   ],
+   "the-mach-system": [
+    801,
+    911,
+    929,
+    926,
+    1167
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ }
+}

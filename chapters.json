@@ -1,0 +1,134 @@
+[
+  {
+    "id": "01",
+    "title": "1. Introduction",
+    "path": "chapters/01.md",
+    "group": "Core"
+  },
+  {
+    "id": "02",
+    "title": "2. Operating-System Structures",
+    "path": "chapters/02.md",
+    "group": "Core"
+  },
+  {
+    "id": "03",
+    "title": "3. Processes",
+    "path": "chapters/03.md",
+    "group": "Core"
+  },
+  {
+    "id": "04",
+    "title": "4. Threads and Concurrency",
+    "path": "chapters/04.md",
+    "group": "Core"
+  },
+  {
+    "id": "05",
+    "title": "5. CPU Scheduling",
+    "path": "chapters/05.md",
+    "group": "Core"
+  },
+  {
+    "id": "06",
+    "title": "6. Synchronization Tools",
+    "path": "chapters/06.md",
+    "group": "Core"
+  },
+  {
+    "id": "07",
+    "title": "7. Synchronization Examples",
+    "path": "chapters/07.md",
+    "group": "Core"
+  },
+  {
+    "id": "08",
+    "title": "8. Deadlocks",
+    "path": "chapters/08.md",
+    "group": "Core"
+  },
+  {
+    "id": "09",
+    "title": "9. Main Memory",
+    "path": "chapters/09.md",
+    "group": "Core"
+  },
+  {
+    "id": "10",
+    "title": "10. Virtual Memory",
+    "path": "chapters/10.md",
+    "group": "Core"
+  },
+  {
+    "id": "11",
+    "title": "11. Mass-Storage Structure",
+    "path": "chapters/11.md",
+    "group": "Core"
+  },
+  {
+    "id": "12",
+    "title": "12. I/O Systems",
+    "path": "chapters/12.md",
+    "group": "Core"
+  },
+  {
+    "id": "13",
+    "title": "13. File-System Interface",
+    "path": "chapters/13.md",
+    "group": "Core"
+  },
+  {
+    "id": "14",
+    "title": "14. File-System Implementation",
+    "path": "chapters/14.md",
+    "group": "Core"
+  },
+  {
+    "id": "15",
+    "title": "15. File-System Internals",
+    "path": "chapters/15.md",
+    "group": "Core"
+  },
+  {
+    "id": "16",
+    "title": "16. Security",
+    "path": "chapters/16.md",
+    "group": "Core"
+  },
+  {
+    "id": "17",
+    "title": "17. Protection",
+    "path": "chapters/17.md",
+    "group": "Core"
+  },
+  {
+    "id": "18",
+    "title": "18. Virtual Machines",
+    "path": "chapters/18.md",
+    "group": "Core"
+  },
+  {
+    "id": "19",
+    "title": "19. Networks and Distributed Systems",
+    "path": "chapters/19.md",
+    "group": "Core"
+  },
+  {
+    "id": "20",
+    "title": "20. The Linux System",
+    "path": "chapters/20.md",
+    "group": "Core"
+  },
+  {
+    "id": "21",
+    "title": "21. Windows",
+    "path": "chapters/21.md",
+    "group": "Core"
+  },
+  {
+    "id": "appendix",
+    "title": "Appendix: influential systems, BSD and Mach",
+    "path": "chapters/appendix.md",
+    "group": "Appendices"
+  }
+]
